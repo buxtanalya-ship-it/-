@@ -3,3 +3,4 @@ openai
 aiogram-stars
 python-dotenv
 Pillow
+httpx
